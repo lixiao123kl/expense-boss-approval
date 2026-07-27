@@ -1,0 +1,11 @@
+# 本地密钥（你自己本地飞书的）
+scripts/config.json
+
+# Python 依赖（从 pip 安装，见 README）
+scripts/pylib/
+__pycache__/
+*.pyc
+
+# 运行产物
+*.xlsx
+*.zip

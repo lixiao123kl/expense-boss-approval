@@ -1,0 +1,8 @@
+{
+  "FEISHU_APP_ID": "cli_xxxxxxxxxxxxxxxx",
+  "FEISHU_APP_SECRET": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "FEISHU_ACCESS_TOKEN": "",
+  "BASE_APP_TOKEN": "bascnxxxxxxxxxxxxxxxx 或新版格式 UmSU...",
+  "BASE_TABLE_ID": "tblxxxxxxxxxxxxxxxx",
+  "DOC_ID": ""
+}
